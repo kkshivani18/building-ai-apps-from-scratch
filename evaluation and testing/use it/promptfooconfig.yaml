@@ -1,0 +1,20 @@
+description: LLM evaluation example comparing two prompt versions
+
+prompts:
+  - "Answer the following question concisely: {{question}}"
+  - "You are a precise assistant. Answer with the key fact only. Question: {{question}}"
+
+providers:
+  - openai:gpt-4o-mini
+
+tests:
+  - vars:
+      question: "What is the capital of France?"
+    assert:
+      - type: contains
+        value: "Paris"
+  - vars:
+      question: "What is the capital of Japan?"
+    assert:
+      - type: contains
+        value: "Tokyo"

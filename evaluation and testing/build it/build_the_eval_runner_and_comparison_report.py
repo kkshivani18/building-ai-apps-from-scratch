@@ -16,11 +16,11 @@ def _load_sibling_module(module_name, file_name):
 
 _confidence_intervals = _load_sibling_module(
     "confidence_interval_calculator",
-    "build-the-confidence-interval-calculator.py",
+    "build_the_confidence_interval_calculator.py",
 )
 _judge_scorer = _load_sibling_module(
     "llm_as_judge_scorer",
-    "build-llm-as-judge-scorer.py",
+    "build_llm_as_judge_scorer.py",
 )
 bootstrap_confidence_interval = _confidence_intervals.bootstrap_confidence_interval
 wilson_confidence_interval = _confidence_intervals.wilson_confidence_interval
